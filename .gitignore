@@ -207,3 +207,13 @@ marimo/_lsp/
 __marimo__/
 .gitignore
 reorganize.sh
+
+# Spark & PySpark temporary files
+.spark-temp/
+**/spark-warehouse/
+**/metastore_db/
+**/derby.log
+
+# Generated lab datasets (evita subir 250 MB de Parquet a GitHub)
+**/data/customers/
+**/data/purchases/
